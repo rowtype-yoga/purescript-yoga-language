@@ -1,15 +1,15 @@
 {
   "workspace": {
     "packages": {
-      "iso639": {
+      "yoga-language": {
         "path": "./",
         "core": {
           "dependencies": [
-            "control",
             "enums",
             "foreign",
             "maybe",
             "prelude",
+            "transformers",
             "yoga-json"
           ],
           "build_plan": [
